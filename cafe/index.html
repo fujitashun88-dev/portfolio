@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>喫茶こもれび（架空のサンプルサイト）</title>
+<meta name="description" content="制作実績用の架空のカフェの店舗サイトです。実在のお店ではありません。">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--green:#2f4a3a;--cream:#f7f1e6;--paper:#fffdf8;--terra:#c8643b;--ink:#2b2622;--sub:#6b625a;--line:#e6dccb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;font-weight:700;letter-spacing:.04em}
+a{color:var(--terra)}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1080px;margin:0 auto}
+.notice{background:#2b2622;color:#fff;font-size:13px;text-align:center;padding-block:6px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(255,253,248,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.top .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.logo{font-size:20px;color:var(--green);text-decoration:none}
+nav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;margin-left:16px}
+@media(max-width:600px){nav a{margin-left:10px;font-size:13px}}
+.hero{background:var(--cream);padding-block:clamp(32px,6vw,72px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(30px,6vw,46px);line-height:1.4;color:var(--green);margin:0 0 12px}
+.hero p{margin:0 0 20px;color:var(--sub)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:999px;background:var(--terra);color:#fff;font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--green);border:2px solid var(--green);margin-left:8px}
+.hero svg{width:100%;height:auto}
+section.s{padding-block:clamp(40px,7vw,80px)}
+section h2{font-size:clamp(24px,4vw,30px);color:var(--green);margin:0 0 6px;text-align:center}
+.en{display:block;text-align:center;color:var(--terra);font-size:13px;letter-spacing:.2em;margin-bottom:24px;font-weight:700}
+.news{list-style:none;padding:0;margin:0 auto;max-width:720px}
+.news li{display:flex;gap:16px;padding:14px 4px;border-bottom:1px solid var(--line)}
+.news time{flex:none;color:var(--sub);font-size:14px;font-variant-numeric:tabular-nums}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:#fff;border-radius:18px;padding:24px;box-shadow:0 2px 0 var(--line)}
+.card svg{width:56px;height:56px;margin-bottom:8px}
+.card h3{margin:0 0 6px;font-size:19px;color:var(--green)}
+.card p{margin:0;color:var(--sub);font-size:15px}
+.menu{background:var(--green);color:#fff}
+.menu h2,.menu .en{color:#fff}.menu .en{color:#f3c9a8}
+.menu-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;max-width:900px;margin:0 auto}
+.menu h3{font-size:18px;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:6px;margin:0 0 8px}
+.menu dl{margin:0}.menu dl div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dotted rgba(255,255,255,.25)}
+.menu dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.menu small{display:block;text-align:center;margin-top:20px;opacity:.75}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;max-width:900px;margin:0 auto}
+@media(max-width:760px){.info{grid-template-columns:minmax(0,1fr)}}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{width:7em;color:var(--green);font-weight:700}
+.access{background:var(--cream);border-radius:18px;padding:24px}
+.access h3{margin:0 0 8px;color:var(--green)}
+footer{background:#2b2622;color:#d9d0c5;font-size:13px;padding-block:28px;text-align:center}
+footer .logo{color:#fff;display:block;margin-bottom:6px}
+.steam path{animation:rise 3s ease-in-out infinite}
+@keyframes rise{0%,100%{opacity:.2;transform:translateY(4px)}50%{opacity:.9;transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.steam path{animation:none}}
+</style>
+</head>
+<body>
+<div class="notice pad">これは制作実績用の<b>架空のサンプルサイト</b>です。実在のお店・住所・電話番号ではありません。</div>
+<header class="top pad"><div class="in">
+<a class="logo" href="#">喫茶こもれび</a>
+<nav><a href="#news">お知らせ</a><a href="#menu">メニュー</a><a href="#info">店舗情報</a></nav>
+</div></header>
+
+<main>
+<section class="hero pad"><div class="in">
+<div>
+<h1>木もれ日の席で、<br>ゆっくり一杯。</h1>
+<p>住宅街の小さな喫茶店。自家焙煎のコーヒーと、毎朝焼く季節のケーキをご用意しています。</p>
+<a class="btn" href="#menu">メニューを見る</a><a class="btn ghost" href="#info">アクセス</a>
+</div>
+<svg viewBox="0 0 420 320" role="img" aria-label="緑の日よけのある小さな喫茶店の外観イラスト">
+<circle cx="210" cy="160" r="150" fill="#efe4d1"/>
+<rect x="80" y="110" width="260" height="170" rx="6" fill="#fffdf8"/>
+<rect x="80" y="110" width="260" height="170" rx="6" fill="none" stroke="#2f4a3a" stroke-width="4"/>
+<path d="M66 110h288l-14-40H80z" fill="#2f4a3a"/>
+<path d="M80 110q18 18 36 0q18 18 36 0q18 18 36 0q18 18 36 0q18 18 36 0q18 18 36 0q18 18 36 0q18 18 36 0" fill="#3f6450"/>
+<text x="210" y="98" font-size="20" fill="#f7f1e6" text-anchor="middle" font-family="sans-serif" font-weight="700">こもれび</text>
+<rect x="104" y="150" width="110" height="90" rx="4" fill="#f3c9a8"/>
+<path d="M159 150v90M104 195h110" stroke="#fffdf8" stroke-width="5"/>
+<rect x="240" y="150" width="76" height="130" rx="4" fill="#c8643b"/>
+<circle cx="302" cy="218" r="4" fill="#f7f1e6"/>
+<rect x="250" y="164" width="56" height="44" rx="3" fill="#f3c9a8" opacity=".8"/>
+<path d="M60 280h300" stroke="#2f4a3a" stroke-width="6" stroke-linecap="round"/>
+<path d="M44 280l6-40h28l6 40z" fill="#c8643b"/>
+<path d="M64 240c-16-30-30-34-38-30 4 16 18 28 38 30zM64 240c8-36 24-46 32-44-2 20-16 38-32 44zM64 240c-4-26 2-44 10-50 6 18 0 38-10 50z" fill="#4f7a5d"/>
+<g transform="translate(330 230)"><rect x="0" y="12" width="40" height="34" rx="8" fill="#fffdf8" stroke="#2f4a3a" stroke-width="4"/><path d="M40 20c14 0 14 18 0 18" fill="none" stroke="#2f4a3a" stroke-width="4"/>
+<g class="steam" fill="none" stroke="#6b625a" stroke-width="3" stroke-linecap="round"><path d="M12 6c-4-6 4-8 0-14"/><path d="M26 6c-4-6 4-8 0-14"/></g></g>
+</svg>
+</div></section>
+
+<section class="s pad" id="news"><div class="in">
+<h2>お知らせ</h2><span class="en">NEWS</span>
+<ul class="news">
+<li><time datetime="2026-12-10">2026.12.10</time><span>冬季限定「ゆず香るチーズケーキ」が始まりました。</span></li>
+<li><time datetime="2026-12-01">2026.12.01</time><span>年末年始の営業日をお知らせします（12/30〜1/3はお休み）。</span></li>
+<li><time datetime="2026-11-20">2026.11.20</time><span>新しい浅煎りの豆「エチオピア」が入荷しました。</span></li>
+</ul>
+<p style="text-align:center;color:var(--sub);font-size:13px">※サンプル用の文章です</p>
+</div></section>
+
+<section class="s pad" style="background:var(--cream)"><div class="in">
+<h2>こもれびのこだわり</h2><span class="en">OUR STORY</span>
+<div class="grid3">
+<div class="card"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#f3c9a8"/><ellipse cx="28" cy="28" rx="10" ry="14" fill="#6b3e26" transform="rotate(30 28 28)"/><path d="M22 20q8 8 12 16" stroke="#f3c9a8" stroke-width="2" fill="none"/></svg><h3>自家焙煎のコーヒー</h3><p>店内の小さな焙煎機で、少しずつ焼いています。豆の販売もしています。</p></div>
+<div class="card"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#dfe8dc"/><path d="M14 36h28l-4-12H18z" fill="#f7e2b8"/><path d="M18 24h20l-2-6H20z" fill="#fffdf8"/><circle cx="28" cy="16" r="3" fill="#c8643b"/></svg><h3>毎朝焼くケーキ</h3><p>季節の果物を使ったケーキを、その日の分だけ焼いています。</p></div>
+<div class="card"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#e8e1f0"/><rect x="14" y="22" width="28" height="18" rx="3" fill="#fffdf8"/><path d="M14 22l4-8h20l4 8" fill="#2f4a3a"/><rect x="24" y="30" width="8" height="10" fill="#c8643b"/></svg><h3>ひとりでも気軽に</h3><p>窓際のカウンター席は、読書や作業にもどうぞ。全席禁煙です。</p></div>
+</div>
+</div></section>
+
+<section class="s pad menu" id="menu"><div class="in">
+<h2>メニュー</h2><span class="en">MENU</span>
+<div class="menu-cols">
+<div><h3>コーヒー・ドリンク</h3><dl>
+<div><dt>こもれびブレンド</dt><dd>550円</dd></div>
+<div><dt>本日の浅煎り</dt><dd>600円</dd></div>
+<div><dt>カフェオレ</dt><dd>600円</dd></div>
+<div><dt>ほうじ茶ラテ</dt><dd>580円</dd></div>
+</dl></div>
+<div><h3>ケーキ・軽食</h3><dl>
+<div><dt>季節のケーキ</dt><dd>520円</dd></div>
+<div><dt>ゆず香るチーズケーキ</dt><dd>550円</dd></div>
+<div><dt>厚切りトースト</dt><dd>450円</dd></div>
+<div><dt>ケーキセット（ドリンク付）</dt><dd>980円</dd></div>
+</dl></div>
+</div>
+<small>※価格は税込み・サンプル用の内容です</small>
+</div></section>
+
+<section class="s pad" id="info"><div class="in">
+<h2>店舗情報</h2><span class="en">INFORMATION</span>
+<div class="info">
+<table><tbody>
+<tr><th>店名</th><td>喫茶こもれび</td></tr>
+<tr><th>営業時間</th><td>9:00〜18:00（L.O. 17:30）</td></tr>
+<tr><th>定休日</th><td>毎週水曜日・第3木曜日</td></tr>
+<tr><th>席数</th><td>18席（カウンター6席）</td></tr>
+<tr><th>電話</th><td>000-0000-0000（架空）</td></tr>
+<tr><th>お支払い</th><td>現金・各種カード・QRコード決済</td></tr>
+</tbody></table>
+<div class="access">
+<h3>アクセス</h3>
+<p style="margin:0 0 8px">〒000-0000 ○○県○○市こもれび町1-2-3（架空の住所）</p>
+<p style="margin:0;color:var(--sub);font-size:15px">○○駅 南口から徒歩6分。公園の向かい、緑の日よけが目印です。駐車場はありません。</p>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer class="pad"><span class="logo">喫茶こもれび</span>© 2026 喫茶こもれび（架空のサンプルサイト）</footer>
+</body>
+</html>

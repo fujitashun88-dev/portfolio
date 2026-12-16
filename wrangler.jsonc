@@ -1,0 +1,6 @@
+// Cloudflare Workers の設定。このフォルダの静的ファイルをそのまま公開する。
+{
+  "name": "portfolio",
+  "compatibility_date": "2026-06-01",
+  "assets": { "directory": "./public" }
+}

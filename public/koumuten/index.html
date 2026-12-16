@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>やまなみ工務店（架空のサンプルサイト）</title>
+<meta name="description" content="制作実績用の架空の工務店の会社サイトです。実在の会社ではありません。">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--wood:#8a5a3b;--wood2:#b98058;--sage:#5f7d63;--bg:#fbfaf7;--ink:#24211e;--sub:#66615b;--line:#e4ded4;--soft:#f1ece4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:"Noto Serif JP","Hiragino Mincho ProN",serif;font-weight:700;letter-spacing:.05em}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1080px;margin:0 auto}
+.notice{background:#24211e;color:#fff;font-size:13px;text-align:center;padding-block:6px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.top .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px}
+.logo{font-size:19px;color:var(--ink);text-decoration:none}.logo span{color:var(--wood)}
+nav{display:flex;align-items:center;gap:14px}
+nav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+nav a.cta{background:var(--wood);color:#fff;padding:8px 14px;border-radius:6px}
+@media(max-width:640px){nav a:not(.cta){display:none}}
+.hero{position:relative;background:linear-gradient(180deg,#e9efe6,#fbfaf7);padding-block:clamp(36px,6vw,80px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:center}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+.hero .kicker{color:var(--sage);font-weight:700;font-size:14px;margin:0 0 8px}
+.hero h1{font-size:clamp(28px,5.4vw,44px);line-height:1.5;margin:0 0 14px}
+.hero p{color:var(--sub);margin:0 0 22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:6px;background:var(--wood);color:#fff;font-weight:700;text-decoration:none}
+.hero svg{width:100%;height:auto}
+section.s{padding-block:clamp(44px,7vw,84px)}
+.sh{margin:0 0 28px}.sh small{display:block;color:var(--wood);font-weight:700;letter-spacing:.18em;font-size:12px}
+.sh h2{font-size:clamp(24px,4vw,32px);margin:4px 0 0}
+.str{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.str div{border-top:3px solid var(--wood);background:#fff;padding:22px 20px;border-radius:0 0 10px 10px}
+.str b{display:block;font-family:"Noto Serif JP",serif;font-size:30px;color:var(--wood2);line-height:1}
+.str h3{margin:8px 0 6px;font-size:19px}.str p{margin:0;color:var(--sub);font-size:15px}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.work{background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.work svg{display:block;width:100%;height:auto}
+.work div{padding:14px 18px}.work h3{margin:0;font-size:17px}.work p{margin:4px 0 0;font-size:14px;color:var(--sub)}
+.tagl{display:inline-block;font-size:12px;background:var(--soft);color:var(--wood);border-radius:4px;padding:1px 8px;margin-right:6px}
+.flow{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;counter-reset:f}
+.flow li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 16px;counter-increment:f}
+.flow li::before{content:"STEP " counter(f);display:block;color:var(--sage);font-weight:700;font-size:12px;letter-spacing:.12em}
+.flow b{display:block;font-size:16px;margin:2px 0 4px}.flow span{font-size:14px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{width:8em;background:var(--soft);font-weight:700}
+.contact{background:#2f2a25;color:#f1ece4}
+.contact .sh small{color:#e0b48e}
+form{display:grid;gap:16px;max-width:720px}
+label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+label em{font-style:normal;background:var(--wood2);color:#fff;font-size:11px;border-radius:3px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px;border-radius:6px;border:1px solid #5a524a;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid #e0b48e;outline-offset:1px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}}
+button{font:inherit;font-weight:700;min-height:52px;border:0;border-radius:6px;background:#e0b48e;color:#2f2a25;cursor:pointer}
+.err{color:#ffb4a2;font-size:13px;margin-top:4px}
+.done{background:#3d6b45;color:#fff;border-radius:8px;padding:14px 16px}
+footer{background:#24211e;color:#c9c1b6;font-size:13px;padding-block:24px;text-align:center}
+</style>
+</head>
+<body>
+<div class="notice pad">これは制作実績用の<b>架空のサンプルサイト</b>です。実在の会社・施工事例ではありません。</div>
+<header class="top pad"><div class="in">
+<a class="logo" href="#">やまなみ<span>工務店</span></a>
+<nav><a href="#strength">私たちの強み</a><a href="#works">施工事例</a><a href="#company">会社概要</a><a class="cta" href="#contact">お問い合わせ</a></nav>
+</div></header>
+
+<main>
+<section class="hero pad"><div class="in">
+<div>
+<p class="kicker">地域の木で、長く住める家を。</p>
+<h1>家族の時間に、<br>ちょうどいい家。</h1>
+<p>新築から、キッチンや浴室のリフォームまで。設計から施工、アフターメンテナンスまで、自社の大工が一貫して担当します。</p>
+<a class="btn" href="#contact">無料で相談する</a>
+</div>
+<svg viewBox="0 0 480 320" role="img" aria-label="山並みを背景にした木造の二階建て住宅のイラスト">
+<path d="M0 210l90-90 70 60 90-110 110 120 120-80v210H0z" fill="#cddbc8"/>
+<path d="M0 240l120-70 100 50 110-60 150 80v80H0z" fill="#a9c1a3"/>
+<rect x="0" y="282" width="480" height="38" fill="#8fa889"/>
+<path d="M150 170l100-70 100 70z" fill="#5a3b28"/>
+<rect x="164" y="168" width="172" height="116" fill="#f4ede2"/>
+<rect x="164" y="168" width="172" height="10" fill="#d8c8b2"/>
+<path d="M164 230h172" stroke="#d8c8b2" stroke-width="3"/>
+<rect x="182" y="186" width="40" height="34" rx="2" fill="#bfd6e6"/><rect x="278" y="186" width="40" height="34" rx="2" fill="#bfd6e6"/>
+<path d="M202 186v34M298 186v34" stroke="#f4ede2" stroke-width="3"/>
+<rect x="182" y="242" width="54" height="34" rx="2" fill="#bfd6e6"/><path d="M209 242v34" stroke="#f4ede2" stroke-width="3"/>
+<rect x="268" y="238" width="38" height="46" rx="2" fill="#8a5a3b"/><circle cx="298" cy="262" r="3" fill="#f4ede2"/>
+<rect x="150" y="282" width="200" height="6" fill="#6b4a33"/>
+<circle cx="400" cy="230" r="34" fill="#5f7d63"/><rect x="396" y="250" width="8" height="34" fill="#6b4a33"/>
+<circle cx="90" cy="244" r="26" fill="#6f8f73"/><rect x="86" y="262" width="8" height="22" fill="#6b4a33"/>
+<circle cx="410" cy="60" r="22" fill="#f6dfb8"/>
+</svg>
+</div></section>
+
+<section class="s pad" id="strength"><div class="in">
+<div class="sh"><small>STRENGTH</small><h2>やまなみ工務店の3つの強み</h2></div>
+<div class="str">
+<div><b>01</b><h3>自社の大工が施工</h3><p>下請けに任せず、経験のある自社の大工が最後まで担当します。</p></div>
+<div><b>02</b><h3>地域の木を使う</h3><p>地元の山で育った杉やひのきを使い、気候に合った家をつくります。</p></div>
+<div><b>03</b><h3>建てたあとも安心</h3><p>引き渡し後も定期点検にうかがい、小さな修理にもすぐ対応します。</p></div>
+</div>
+</div></section>
+
+<section class="s pad" id="works" style="background:var(--soft)"><div class="in">
+<div class="sh"><small>WORKS</small><h2>施工事例</h2></div>
+<div class="works">
+<article class="work"><svg viewBox="0 0 300 180" aria-hidden="true"><rect width="300" height="180" fill="#dfe8dc"/><path d="M70 90l80-50 80 50z" fill="#5a3b28"/><rect x="82" y="88" width="136" height="72" fill="#f4ede2"/><rect x="100" y="104" width="34" height="26" fill="#bfd6e6"/><rect x="166" y="104" width="34" height="56" fill="#8a5a3b"/><rect x="0" y="160" width="300" height="20" fill="#a9c1a3"/></svg>
+<div><span class="tagl">新築</span><h3>平屋の木の家</h3><p>延床面積 約30坪／家族4人</p></div></article>
+<article class="work"><svg viewBox="0 0 300 180" aria-hidden="true"><rect width="300" height="180" fill="#f1e6d6"/><rect x="40" y="60" width="220" height="20" rx="3" fill="#b98058"/><rect x="40" y="80" width="220" height="60" fill="#fbfaf7"/><rect x="56" y="92" width="60" height="36" rx="3" fill="#d8c8b2"/><circle cx="200" cy="110" r="16" fill="#cfd8de"/><rect x="0" y="140" width="300" height="40" fill="#d8c8b2"/><rect x="120" y="30" width="60" height="22" rx="4" fill="#f6dfb8"/></svg>
+<div><span class="tagl">リフォーム</span><h3>対面式キッチンへの改装</h3><p>工期 約3週間</p></div></article>
+<article class="work"><svg viewBox="0 0 300 180" aria-hidden="true"><rect width="300" height="180" fill="#e6eef3"/><rect x="60" y="50" width="180" height="100" rx="8" fill="#fbfaf7"/><rect x="80" y="70" width="140" height="56" rx="28" fill="#bfd6e6"/><rect x="0" y="150" width="300" height="30" fill="#cfd8de"/><path d="M110 60q10-20 20 0" stroke="#5f7d63" stroke-width="4" fill="none"/></svg>
+<div><span class="tagl">リフォーム</span><h3>段差のない浴室</h3><p>手すりの設置・床の段差解消</p></div></article>
+</div>
+<p style="font-size:13px;color:var(--sub)">※イラストと内容はサンプルです</p>
+</div></section>
+
+<section class="s pad"><div class="in">
+<div class="sh"><small>FLOW</small><h2>家づくりの流れ</h2></div>
+<ol class="flow">
+<li><b>ご相談</b><span>ご希望やご予算をうかがいます。</span></li>
+<li><b>プランのご提案</b><span>間取りと概算のお見積もりをお出しします。</span></li>
+<li><b>ご契約・着工</b><span>工程表をお渡しし、工事を始めます。</span></li>
+<li><b>お引き渡し</b><span>完成後に一緒に確認してお引き渡しします。</span></li>
+<li><b>アフター点検</b><span>定期的に点検にうかがいます。</span></li>
+</ol>
+</div></section>
+
+<section class="s pad" id="company" style="background:var(--soft)"><div class="in">
+<div class="sh"><small>COMPANY</small><h2>会社概要</h2></div>
+<div style="overflow-x:auto"><table><tbody>
+<tr><th>会社名</th><td>やまなみ工務店（架空）</td></tr>
+<tr><th>所在地</th><td>〒000-0000 ○○県○○市やまなみ1-2-3（架空の住所）</td></tr>
+<tr><th>電話</th><td>000-0000-0000（架空）</td></tr>
+<tr><th>営業時間</th><td>8:30〜17:30（日曜・祝日休み）</td></tr>
+<tr><th>事業内容</th><td>木造住宅の設計・施工、リフォーム、メンテナンス</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="s pad contact" id="contact"><div class="in">
+<div class="sh"><small>CONTACT</small><h2>お問い合わせ</h2></div>
+<p style="margin-top:-12px">ご相談・お見積もりは無料です。3営業日以内にご連絡します。</p>
+<form id="f" novalidate>
+<div class="two">
+<div><label for="name">お名前<em>必須</em></label><input id="name" name="name" autocomplete="name"></div>
+<div><label for="tel">電話番号</label><input id="tel" name="tel" type="tel" autocomplete="tel" inputmode="tel"></div>
+</div>
+<div><label for="email">メールアドレス<em>必須</em></label><input id="email" name="email" type="email" autocomplete="email"></div>
+<div><label for="kind">ご相談の内容</label><select id="kind" name="kind"><option>新築</option><option>リフォーム</option><option>修理・メンテナンス</option><option>その他</option></select></div>
+<div><label for="msg">ご質問・ご要望<em>必須</em></label><textarea id="msg" name="msg" rows="5"></textarea></div>
+<button type="submit">内容を確認して送信する</button>
+<div id="result" aria-live="polite"></div>
+</form>
+</div></section>
+</main>
+
+<footer class="pad">© 2026 やまなみ工務店（架空のサンプルサイト）</footer>
+<script>
+{
+const f = document.getElementById('f');
+f.addEventListener('submit', e => {
+  e.preventDefault();
+  f.querySelectorAll('.err').forEach(x => x.remove());
+  let ok = true;
+  const need = [['name', 'お名前を入力してください'], ['email', 'メールアドレスを入力してください'], ['msg', 'ご質問・ご要望を入力してください']];
+  for (const [id, m] of need) {
+    const el = document.getElementById(id);
+    const bad = !el.value.trim() || (id === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value));
+    if (bad) { ok = false; const p = document.createElement('p'); p.className = 'err'; p.textContent = id === 'email' && el.value.trim() ? 'メールアドレスの形式を確認してください' : m; el.after(p); }
+  }
+  const r = document.getElementById('result');
+  r.innerHTML = '';
+  if (ok) { const d = document.createElement('p'); d.className = 'done'; d.textContent = 'これはサンプルのため送信されません。実際のサイトでは、ここでメールが届く仕組みにします。'; r.append(d); }
+});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Web制作 ポートフォリオ</title>
+<meta name="description" content="ホームページ・LP制作の制作実績とサンプルの一覧です。スマホ対応、SEOの基本設定、公開まで一貫して対応します。">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbfa,#121314);--card:light-dark(#fff,#1c1e20);--ink:light-dark(#1d1f21,#eceded);--sub:light-dark(#62666b,#a7abb0);--line:light-dark(#e6e6e3,#2c2f33);--acc:light-dark(#1d2bd8,#8d97ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1040px;margin:0 auto}
+header{padding-block:clamp(36px,6vw,72px) 12px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.35;margin:0 0 10px}
+.lead{color:var(--sub);max-width:42em;margin:0}
+h2{font-size:20px;margin:36px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.w{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.w:hover{border-color:var(--acc)}
+.thumb{aspect-ratio:16/9;display:grid;place-items:center;font-weight:800;font-size:22px;letter-spacing:.06em}
+.w div.t{padding:14px 18px 18px}
+.w h3{margin:0 0 4px;font-size:17px;color:var(--acc)}
+.w p{margin:0;font-size:14px;color:var(--sub)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 10px;color:var(--sub)}
+.real{font-size:12px;font-weight:700;color:#fff;background:#2f7a4f;border-radius:4px;padding:1px 8px;margin-right:6px;vertical-align:2px}
+.sample{font-size:12px;font-weight:700;color:var(--sub);border:1px solid var(--line);border-radius:4px;padding:0 8px;margin-right:6px;vertical-align:2px}
+ul.can{padding-left:1.2em;color:var(--sub)}
+footer{color:var(--sub);font-size:13px;padding-block:32px;border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head>
+<body>
+<header class="pad"><div class="in">
+<h1>Web制作 ポートフォリオ</h1>
+<p class="lead">ホームページ・LP（申込ページ）の制作実績とサンプルです。スマホ対応、表示の速さ、SEOの基本設定から、ドメインの設定・公開まで一貫して対応します。</p>
+</div></header>
+<main class="pad"><div class="in">
+<h2>制作実績</h2>
+<div class="grid">
+<a class="w" href="https://zeimu-tools.com/"><div class="thumb" style="background:#fff4e8;color:#1d2bd8">zeimu-tools.com</div><div class="t">
+<h3><span class="real">公開中</span>ぜいむツール工房</h3><p>フリーランス向けのお金の計算ツールと解説記事のサイト。企画・制作・公開・運用まで担当。</p>
+<div class="tags"><span>計算ツール</span><span>記事サイト</span><span>SEO・構造化データ</span><span>独自ドメイン</span><span>アクセス解析</span></div></div></a>
+</div>
+<h2>サンプル（架空のお店・会社）</h2>
+<div class="grid">
+<a class="w" href="cafe/"><div class="thumb" style="background:#2f4a3a;color:#f7f1e6">喫茶こもれび</div><div class="t">
+<h3><span class="sample">サンプル</span>カフェの店舗サイト</h3><p>お知らせ、メニュー、店舗情報、アクセスを1ページにまとめた、小さなお店向けの構成。</p>
+<div class="tags"><span>店舗サイト</span><span>1ページ構成</span><span>スマホ対応</span></div></div></a>
+<a class="w" href="koumuten/"><div class="thumb" style="background:#efe7dc;color:#8a5a3b">やまなみ工務店</div><div class="t">
+<h3><span class="sample">サンプル</span>工務店の会社サイト</h3><p>強み、施工事例、家づくりの流れ、会社概要、入力チェック付きのお問い合わせフォーム。</p>
+<div class="tags"><span>会社サイト</span><span>お問い合わせフォーム</span><span>信頼感のあるデザイン</span></div></div></a>
+<a class="w" href="pilates/"><div class="thumb" style="background:#e3f1ee;color:#1f5e5b">Pilates Studio りん</div><div class="t">
+<h3><span class="sample">サンプル</span>ピラティス教室の体験申込LP</h3><p>悩み→理由→流れ→料金→よくある質問→申込の流れで、申込につなげる縦長のLP。画面下に申込ボタンを固定。</p>
+<div class="tags"><span>LP</span><span>申込フォーム</span><span>CTAの固定表示</span></div></div></a>
+</div>
+<h2>対応できること</h2>
+<ul class="can">
+<li>ホームページ・LPのデザインとコーディング（HTML/CSS/JavaScript、スマホ対応）</li>
+<li>お問い合わせ・申込フォームの設置</li>
+<li>SEOの基本設定（タイトル・説明文、構造化データ、サイトマップ、Search Console登録）</li>
+<li>独自ドメインの設定、公開、アクセス解析の導入</li>
+<li>既存サイトの文章・画像の差し替え、部分的な修正</li>
+</ul>
+<p style="color:var(--sub);font-size:14px">※サンプルは、実在のお店・会社ではありません。制作にはAIツールも活用し、仕上がりは自分の目で確認してから納品します。</p>
+</div></main>
+<footer class="pad"><div class="in">© 2026 Web制作 ポートフォリオ</div></footer>
+</body>
+</html>
