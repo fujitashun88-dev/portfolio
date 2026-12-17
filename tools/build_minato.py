@@ -40,12 +40,28 @@ def page(fname, title, desc, body, scripts=''):
 <p>〒000-0000 ○○県○○市みなと町1-2-3（架空の住所）　TEL 000-0000-0000（架空）<br>© 2026 みなと印刷（架空のサンプルサイト）</p>
 </div></footer>
 {scripts}
+<script>
+(function(){{
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.documentElement.classList.add("js");
+  var head=document.querySelector("header.top");
+  addEventListener("scroll",function(){{head.classList.toggle("sc",scrollY>8)}},{{passive:true}});
+  var els=[].slice.call(document.querySelectorAll(".sh,.svc,.work,.svc-row,.flow li,.news li,.narrow > *,.hero-ph,.cta-band .in,.phead h1"));
+  els.forEach(function(e,i){{e.classList.add("rv");var p=e.parentElement;e.style.setProperty("--d",Math.min([].indexOf.call(p.children,e),5))}});
+  if(reduce||!("IntersectionObserver" in window)){{els.forEach(function(e){{e.classList.add("in")}});return;}}
+  var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add("in");io.unobserve(e.target)}}}})}},{{rootMargin:"0px 0px -8% 0px"}});
+  els.forEach(function(e){{io.observe(e)}});
+  var px=[].slice.call(document.querySelectorAll("[data-px]")),t=false;
+  function f(){{var vh=innerHeight;px.forEach(function(el){{var b=el.parentElement.getBoundingClientRect();if(b.bottom<0||b.top>vh)return;var q=(b.top+b.height/2-vh/2)/vh;el.style.transform="translate3d(0,"+(q*-parseFloat(el.dataset.px))+"px,0) scale(1.12)"}});t=false}}
+  addEventListener("scroll",function(){{if(!t){{t=true;requestAnimationFrame(f)}}}},{{passive:true}});f();
+}})();
+</script>
 </body>
 </html>
 '''
 
 def head(title, en):
-    return f'<section class="phead pad"><div class="in"><span class="en">{en}</span><h1>{title}</h1></div></section>'
+    return f'<section class="phead pad"><img class="phead-bg" src="img/paper.jpg" alt="" aria-hidden="true"><div class="in"><span class="en">{en}</span><h1>{title}</h1></div></section>'
 
 HERO_SVG = '''<svg class="hero-art" viewBox="0 0 420 320" role="img" aria-label="刷り上がったチラシと冊子、色の見本のイラスト">
 <circle cx="250" cy="150" r="140" fill="#eef6fb"/>
@@ -89,7 +105,7 @@ pages['index.html'] = page('index.html', 'トップ', '制作実績用の架空�
 <p class="lead">名刺1箱から会社案内の冊子まで。デザインから印刷・加工まで社内で一貫して行うので、急ぎのご依頼にも対応できます。</p>
 <a class="btn" href="contact.html">無料でお見積もり</a> <a class="btn ghost" href="works.html">制作実績を見る</a>
 </div>
-{HERO_SVG}
+<div class="hero-ph"><div class="hero-main"><img data-px="50" src="img/press.jpg" alt="印刷機を操作する職人"></div><div class="hero-sub"><img src="img/cards.jpg" alt="刷り上がったカード"></div>{DOTS}</div>
 </div></section>
 <section class="band pad"><div class="in">
 <div class="sh"><span class="en">SERVICE</span><h2>できること</h2></div>
@@ -109,6 +125,7 @@ pages['index.html'] = page('index.html', 'トップ', '制作実績用の架空�
 
 pages['about.html'] = page('about.html', '会社案内', '架空の印刷会社「みなと印刷」の会社案内（サンプル）です。', head('会社案内', 'ABOUT') + '''
 <section class="band pad"><div class="in narrow">
+<figure class="about-ph"><img data-px="40" src="img/press2.jpg" alt="印刷機が並ぶ工場の様子"></figure>
 <h2>ごあいさつ</h2>
 <p>みなと印刷は、港町の小さな活版印刷所として始まりました。時代とともに機械は変わりましたが、「お客さまの想いを、まっすぐ紙にのせる」という姿勢は変わりません。名刺1箱のご注文でも、ていねいにお話をうかがいます。</p>
 <p class="sign">代表取締役　港 一郎（架空の人物）</p>

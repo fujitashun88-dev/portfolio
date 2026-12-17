@@ -25,18 +25,7 @@
 <p class="lead">名刺1箱から会社案内の冊子まで。デザインから印刷・加工まで社内で一貫して行うので、急ぎのご依頼にも対応できます。</p>
 <a class="btn" href="contact.html">無料でお見積もり</a> <a class="btn ghost" href="works.html">制作実績を見る</a>
 </div>
-<svg class="hero-art" viewBox="0 0 420 320" role="img" aria-label="刷り上がったチラシと冊子、色の見本のイラスト">
-<circle cx="250" cy="150" r="140" fill="#eef6fb"/>
-<g transform="rotate(-10 150 170)"><rect x="70" y="80" width="150" height="200" rx="6" fill="#fff" stroke="#d7dce3" stroke-width="2"/>
-<rect x="86" y="98" width="118" height="70" rx="4" fill="#00a0e9" opacity=".85"/><circle cx="170" cy="130" r="20" fill="#ffe100"/>
-<rect x="86" y="182" width="90" height="10" rx="5" fill="#1b1d21"/><rect x="86" y="200" width="118" height="6" rx="3" fill="#cfd5dd"/><rect x="86" y="214" width="100" height="6" rx="3" fill="#cfd5dd"/>
-<rect x="86" y="244" width="50" height="18" rx="9" fill="#e4007f"/></g>
-<g transform="rotate(6 300 190)"><rect x="230" y="110" width="130" height="170" rx="6" fill="#1b1d21"/><rect x="244" y="126" width="102" height="60" rx="4" fill="#e4007f"/>
-<rect x="244" y="200" width="70" height="8" rx="4" fill="#fff"/><rect x="244" y="216" width="102" height="5" rx="2.5" fill="#6b7280"/><rect x="244" y="228" width="86" height="5" rx="2.5" fill="#6b7280"/>
-<path d="M230 116v158" stroke="#3a3f47" stroke-width="6"/></g>
-<g transform="translate(300 40)"><circle cx="0" cy="0" r="14" fill="#00a0e9"/><circle cx="22" cy="0" r="14" fill="#e4007f" opacity=".9"/><circle cx="44" cy="0" r="14" fill="#ffe100"/><circle cx="66" cy="0" r="14" fill="#1b1d21"/></g>
-<rect x="30" y="290" width="370" height="8" rx="4" fill="#d7dce3"/>
-</svg>
+<div class="hero-ph"><div class="hero-main"><img data-px="50" src="img/press.jpg" alt="印刷機を操作する職人"></div><div class="hero-sub"><img src="img/cards.jpg" alt="刷り上がったカード"></div><span class="dots" aria-hidden="true"><i class="c"></i><i class="m"></i><i class="y"></i><i class="k"></i></span></div>
 </div></section>
 <section class="band pad"><div class="in">
 <div class="sh"><span class="en">SERVICE</span><h2>できること</h2></div>
@@ -64,5 +53,21 @@
 <p>〒000-0000 ○○県○○市みなと町1-2-3（架空の住所）　TEL 000-0000-0000（架空）<br>© 2026 みなと印刷（架空のサンプルサイト）</p>
 </div></footer>
 <script src="news.js" defer></script>
+<script>
+(function(){
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.documentElement.classList.add("js");
+  var head=document.querySelector("header.top");
+  addEventListener("scroll",function(){head.classList.toggle("sc",scrollY>8)},{passive:true});
+  var els=[].slice.call(document.querySelectorAll(".sh,.svc,.work,.svc-row,.flow li,.news li,.narrow > *,.hero-ph,.cta-band .in,.phead h1"));
+  els.forEach(function(e,i){e.classList.add("rv");var p=e.parentElement;e.style.setProperty("--d",Math.min([].indexOf.call(p.children,e),5))});
+  if(reduce||!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});
+  els.forEach(function(e){io.observe(e)});
+  var px=[].slice.call(document.querySelectorAll("[data-px]")),t=false;
+  function f(){var vh=innerHeight;px.forEach(function(el){var b=el.parentElement.getBoundingClientRect();if(b.bottom<0||b.top>vh)return;var q=(b.top+b.height/2-vh/2)/vh;el.style.transform="translate3d(0,"+(q*-parseFloat(el.dataset.px))+"px,0) scale(1.12)"});t=false}
+  addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(f)}},{passive:true});f();
+})();
+</script>
 </body>
 </html>

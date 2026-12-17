@@ -17,7 +17,7 @@
 <nav class="gnav" aria-label="メニュー"><a href="about.html">会社案内</a><a href="service.html">サービス</a><a href="works.html">制作実績</a><a href="news.html">お知らせ</a><a href="contact.html" aria-current="page">お問い合わせ</a></nav>
 </div></header>
 <main>
-<section class="phead pad"><div class="in"><span class="en">CONTACT</span><h1>お問い合わせ</h1></div></section>
+<section class="phead pad"><img class="phead-bg" src="img/paper.jpg" alt="" aria-hidden="true"><div class="in"><span class="en">CONTACT</span><h1>お問い合わせ</h1></div></section>
 <section class="band pad"><div class="in narrow">
 <p>お見積もりは無料です。2営業日以内にご連絡します。</p>
 <form id="f" novalidate>
@@ -60,6 +60,22 @@ f.addEventListener('submit', e => {
   if (ok) { const d = document.createElement('p'); d.className = 'done'; d.textContent = 'これはサンプルのため送信されません。実際のサイトでは、担当者にメールが届く仕組みにします。'; r.append(d); }
 });
 }
+</script>
+<script>
+(function(){
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.documentElement.classList.add("js");
+  var head=document.querySelector("header.top");
+  addEventListener("scroll",function(){head.classList.toggle("sc",scrollY>8)},{passive:true});
+  var els=[].slice.call(document.querySelectorAll(".sh,.svc,.work,.svc-row,.flow li,.news li,.narrow > *,.hero-ph,.cta-band .in,.phead h1"));
+  els.forEach(function(e,i){e.classList.add("rv");var p=e.parentElement;e.style.setProperty("--d",Math.min([].indexOf.call(p.children,e),5))});
+  if(reduce||!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});
+  els.forEach(function(e){io.observe(e)});
+  var px=[].slice.call(document.querySelectorAll("[data-px]")),t=false;
+  function f(){var vh=innerHeight;px.forEach(function(el){var b=el.parentElement.getBoundingClientRect();if(b.bottom<0||b.top>vh)return;var q=(b.top+b.height/2-vh/2)/vh;el.style.transform="translate3d(0,"+(q*-parseFloat(el.dataset.px))+"px,0) scale(1.12)"});t=false}
+  addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(f)}},{passive:true});f();
+})();
 </script>
 </body>
 </html>

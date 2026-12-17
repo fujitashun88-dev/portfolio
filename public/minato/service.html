@@ -17,7 +17,7 @@
 <nav class="gnav" aria-label="メニュー"><a href="about.html">会社案内</a><a href="service.html" aria-current="page">サービス</a><a href="works.html">制作実績</a><a href="news.html">お知らせ</a><a href="contact.html">お問い合わせ</a></nav>
 </div></header>
 <main>
-<section class="phead pad"><div class="in"><span class="en">SERVICE</span><h1>サービス</h1></div></section>
+<section class="phead pad"><img class="phead-bg" src="img/paper.jpg" alt="" aria-hidden="true"><div class="in"><span class="en">SERVICE</span><h1>サービス</h1></div></section>
 <section class="band pad"><div class="in">
 <div class="svc-row"><div><h2>名刺・ショップカード</h2><p>少ない枚数から、急ぎの依頼まで対応します。</p></div><p class="price big">100枚 2,000円〜</p></div><div class="svc-row"><div><h2>チラシ・ポスター</h2><p>新聞折込やポスティング用の大量印刷も。</p></div><p class="price big">A4 1,000枚 8,000円〜</p></div><div class="svc-row"><div><h2>パンフレット・冊子</h2><p>会社案内や記念誌など、ページ数の多いものも。</p></div><p class="price big">見積もり</p></div><div class="svc-row"><div><h2>デザインのご相談</h2><p>データがなくても大丈夫。文章と写真から作ります。</p></div><p class="price big">5,000円〜</p></div>
 <p class="note">※価格は目安です（税込・サンプル用の内容）。紙の種類や部数によって変わります。</p>
@@ -37,5 +37,21 @@
 <p>〒000-0000 ○○県○○市みなと町1-2-3（架空の住所）　TEL 000-0000-0000（架空）<br>© 2026 みなと印刷（架空のサンプルサイト）</p>
 </div></footer>
 
+<script>
+(function(){
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.documentElement.classList.add("js");
+  var head=document.querySelector("header.top");
+  addEventListener("scroll",function(){head.classList.toggle("sc",scrollY>8)},{passive:true});
+  var els=[].slice.call(document.querySelectorAll(".sh,.svc,.work,.svc-row,.flow li,.news li,.narrow > *,.hero-ph,.cta-band .in,.phead h1"));
+  els.forEach(function(e,i){e.classList.add("rv");var p=e.parentElement;e.style.setProperty("--d",Math.min([].indexOf.call(p.children,e),5))});
+  if(reduce||!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});
+  els.forEach(function(e){io.observe(e)});
+  var px=[].slice.call(document.querySelectorAll("[data-px]")),t=false;
+  function f(){var vh=innerHeight;px.forEach(function(el){var b=el.parentElement.getBoundingClientRect();if(b.bottom<0||b.top>vh)return;var q=(b.top+b.height/2-vh/2)/vh;el.style.transform="translate3d(0,"+(q*-parseFloat(el.dataset.px))+"px,0) scale(1.12)"});t=false}
+  addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(f)}},{passive:true});f();
+})();
+</script>
 </body>
 </html>
