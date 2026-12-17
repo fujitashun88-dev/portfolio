@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ふじ｜Web制作 ホームページ・LP制作のご相談</title>
+<meta name="description" content="スマホで見やすいホームページ・LPを、企画から公開まで一貫して制作します。LP 3万円〜、店舗サイト 8万円〜。小さなお店・個人事業の方のご相談をお待ちしています。">
+<meta property="og:title" content="ふじ｜Web制作 ホームページ・LP制作のご相談">
+<meta property="og:description" content="スマホで見やすいホームページ・LPを、企画から公開まで一貫して制作します。">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.png" type="image/png">
+<style>
+:root{color-scheme:light;--acc:#1d2bd8;--acc2:#3b49f0;--coral:#ef7d62;--warm:#fff4e8;--soft:#f3f5fb;--ink:#1d1f2a;--sub:#5b6070;--line:#e2e5ee}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;overflow-x:clip;padding-bottom:72px}
+h1,h2,h3{line-height:1.45;letter-spacing:.02em}
+a{color:var(--acc)}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1040px;margin:0 auto}
+header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.top .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--ink);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:50%}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border-radius:999px;background:var(--coral);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 3px 0 #c95f47}
+.btn.sm{min-height:40px;padding:6px 16px;font-size:14px;box-shadow:none}
+.btn.ghost{background:#fff;color:var(--acc);border:2px solid var(--acc);box-shadow:none}
+.hero{background:var(--warm);padding-block:clamp(32px,6vw,72px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:340px;margin:0 auto}}
+.tag{display:inline-block;background:#ffe3d8;color:#c4502f;font-weight:700;font-size:13px;border-radius:999px;padding:3px 12px;margin:0 0 12px}
+.hero h1{font-size:clamp(28px,6vw,42px);margin:0 0 12px}.hero h1 em{font-style:normal;color:var(--acc)}.ph{display:inline-block}
+.hero p{color:var(--sub);margin:0 0 20px}
+.hero svg{width:100%;height:auto;display:block}
+.hero .btns{display:flex;flex-wrap:wrap;gap:10px}
+section.s{padding-block:clamp(44px,7vw,80px)}
+.sh{text-align:center;margin-bottom:28px}.sh small{display:block;color:var(--coral);font-weight:800;letter-spacing:.18em;font-size:12px}
+.sh h2{font-size:clamp(22px,4.4vw,30px);margin:4px 0 0}
+.worry{list-style:none;padding:0;margin:0 auto;max-width:720px;display:grid;gap:10px}
+.worry li{background:var(--soft);border-radius:12px;padding:12px 16px 12px 46px;position:relative;font-weight:600}
+.worry li::before{content:"";position:absolute;left:16px;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:var(--acc);box-shadow:inset 0 0 0 5px #c9cff8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--sub);font-size:15px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--acc);display:grid;place-items:center;margin-bottom:10px}.ico svg{width:26px;height:26px}
+.price{background:var(--soft)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.plan{background:#fff;border-radius:16px;padding:22px;border-top:5px solid var(--acc)}
+.plan:nth-child(2){border-top-color:var(--coral)}.plan:nth-child(4){border-top-color:#9aa3c7}
+.plan h3{margin:0;font-size:17px}.plan .yen{font-size:30px;font-weight:800;color:var(--ink);margin:4px 0;font-variant-numeric:tabular-nums}.plan .yen small{font-size:15px}
+.plan ul{margin:8px 0 0;padding-left:1.2em;color:var(--sub);font-size:14px}
+.note{font-size:13px;color:var(--sub);text-align:center;margin-top:16px}
+.flow{list-style:none;padding:0;margin:0 auto;max-width:760px;counter-reset:f;display:grid;gap:10px}
+.flow li{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:14px;padding:14px 16px;counter-increment:f}
+.flow li::before{content:counter(f);flex:none;width:32px;height:32px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;display:grid;place-items:center}
+.flow b{display:block}.flow span{color:var(--sub);font-size:15px}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.work{display:block;border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;color:inherit}
+.work:hover{border-color:var(--acc)}.work b{display:block;color:var(--acc);font-size:17px}.work span{color:var(--sub);font-size:15px}
+details{border-bottom:1px solid var(--line);padding:14px 4px;max-width:760px;margin:0 auto}
+summary{font-weight:700;cursor:pointer;min-height:28px}
+details p{margin:8px 0 0;color:var(--sub)}
+.contact{background:var(--acc);color:#fff;text-align:center}
+.contact h2{color:#fff}.contact p{max-width:40em;margin:0 auto 20px;opacity:.92}
+.contact .btn{background:#fff;color:var(--acc);box-shadow:0 3px 0 #0f1880}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:flex;justify-content:center;padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom,0px))}
+.sticky .btn{width:min(100%,420px);min-height:48px}
+footer{text-align:center;color:var(--sub);font-size:13px;padding-block:24px}
+</style>
+</head>
+<body>
+<header class="top pad"><div class="in">
+<a class="brand" href="#"><img src="icon.png" alt="">ふじ｜Web制作</a>
+<a class="btn sm" href="#contact">無料で相談する</a>
+</div></header>
+
+<main>
+<section class="hero pad"><div class="in">
+<div>
+<p class="tag">小さなお店・個人事業の方へ</p>
+<h1><span class="ph">スマホで見やすい</span><span class="ph">ホームページを、</span><br><em class="ph">企画から公開まで。</em></h1>
+<p>ホームページ・LP（申込ページ）の制作を、一人で一貫してお手伝いします。「何から始めればいいか分からない」という段階からご相談ください。</p>
+<div class="btns"><a class="btn" href="#contact">無料で相談する</a><a class="btn ghost" href="#works">制作実績を見る</a></div>
+</div>
+<svg viewBox="0 0 400 320" role="img" aria-label="パソコンとスマホに表示されたホームページのイラスト">
+<circle cx="210" cy="160" r="140" fill="#e4e9ff"/><circle cx="330" cy="60" r="24" fill="#ffd9c7"/>
+<rect x="60" y="90" width="240" height="170" rx="14" fill="#fff" stroke="#c9cff8" stroke-width="2"/>
+<rect x="60" y="90" width="240" height="30" rx="14" fill="#eef1ff"/><rect x="60" y="106" width="240" height="14" fill="#eef1ff"/>
+<circle cx="80" cy="105" r="5" fill="#ef7d62"/><circle cx="96" cy="105" r="5" fill="#ffd24a"/><circle cx="112" cy="105" r="5" fill="#5fc38a"/>
+<rect x="80" y="138" width="120" height="14" rx="7" fill="#1d2bd8"/><rect x="80" y="162" width="170" height="8" rx="4" fill="#d5daf5"/><rect x="80" y="178" width="150" height="8" rx="4" fill="#d5daf5"/>
+<rect x="80" y="206" width="70" height="26" rx="13" fill="#ef7d62"/>
+<rect x="250" y="150" width="90" height="150" rx="14" fill="#22252f"/><rect x="258" y="164" width="74" height="122" rx="6" fill="#fff"/>
+<rect x="266" y="176" width="44" height="8" rx="4" fill="#1d2bd8"/><rect x="266" y="192" width="58" height="6" rx="3" fill="#d5daf5"/><rect x="266" y="204" width="50" height="6" rx="3" fill="#d5daf5"/><rect x="266" y="256" width="40" height="18" rx="9" fill="#ef7d62"/>
+<path d="M330 112l7 15 15 7-15 7-7 15-7-15-15-7 15-7z" fill="#ffd24a"/>
+</svg>
+</div></section>
+
+<section class="s pad"><div class="in">
+<div class="sh"><small>WORRIES</small><h2>こんなお悩みはありませんか？</h2></div>
+<ul class="worry">
+<li>お店や仕事のホームページがまだない</li>
+<li>ホームページはあるけれど、古くてスマホで見にくい</li>
+<li>お知らせや営業日を、自分で更新できなくて困っている</li>
+<li>キャンペーンや体験の申込ページ（LP）を作りたい</li>
+<li>制作会社に頼むほどの予算はない</li>
+</ul>
+</div></section>
+
+<section class="s pad" style="padding-top:0"><div class="in">
+<div class="sh"><small>SERVICE</small><h2>できること</h2></div>
+<div class="grid">
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 6h4M10 18h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>LP（申込ページ）</h3><p>体験・予約・資料請求などにつなげる、縦長1ページのページ。</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10l8-6 8 6v10H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 20v-6h4v6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div><h3>店舗サイト</h3><p>メニュー、営業時間、アクセス、お知らせをまとめた、お店のホームページ。</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 7h3M13 7h3M8 11h3M13 11h3M8 15h3M13 15h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>会社サイト</h3><p>会社概要、サービス、実績、お問い合わせなど、複数ページの会社案内。</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div><h3>更新・修正</h3><p>文章や画像の差し替え、スマホ表示の調整など、今あるサイトの手直し。</p></div>
+</div>
+<p class="note">お問い合わせフォームの設置、検索に関わる基本設定、独自ドメインの設定・公開まで、まとめてお任せいただけます。</p>
+</div></section>
+
+<section class="s pad price" id="price"><div class="in">
+<div class="sh"><small>PRICE</small><h2>料金の目安</h2></div>
+<div class="plans">
+<div class="plan"><h3>LP（1ページ）</h3><p class="yen">30,000<small>円〜</small></p><ul><li>スマホ対応</li><li>申込ボタン・フォーム設置</li><li>目安：2週間〜</li></ul></div>
+<div class="plan"><h3>店舗サイト（4〜5ページ）</h3><p class="yen">80,000<small>円〜</small></p><ul><li>お知らせを更新しやすい作り</li><li>お問い合わせフォーム</li><li>目安：3〜5週間</li></ul></div>
+<div class="plan"><h3>会社サイト（6ページ前後）</h3><p class="yen">150,000<small>円〜</small></p><ul><li>複数ページの構成</li><li>検索に関わる基本設定</li><li>目安：1〜2か月</li></ul></div>
+<div class="plan"><h3>更新・修正</h3><p class="yen">5,000<small>円〜</small></p><ul><li>文章・画像の差し替え</li><li>レイアウトの調整</li><li>内容を見てお見積もり</li></ul></div>
+</div>
+<p class="note">金額は税込の目安です。ページ数や内容に合わせて、お見積もりをお出しします。サーバー代・ドメイン代など、外部サービスの費用は別途かかる場合があります。</p>
+</div></section>
+
+<section class="s pad"><div class="in">
+<div class="sh"><small>FLOW</small><h2>制作の流れ</h2></div>
+<ol class="flow">
+<li><div><b>ご相談（無料）</b><span>作りたいもの、ご予算、ご希望の時期をお聞かせください。</span></div></li>
+<li><div><b>お見積もり・ご提案</b><span>ページ構成と金額、納期をお出しします。</span></div></li>
+<li><div><b>ご契約・着手金のお支払い</b><span>内容に合意いただいてから、着手金（半額）をお支払いいただき制作を始めます。</span></div></li>
+<li><div><b>制作・ご確認</b><span>確認用のURLをお送りします。スマホとパソコンで見ながら修正します。</span></div></li>
+<li><div><b>公開・残金のお支払い</b><span>公開後、残りの金額をお支払いいただきます。更新方法もご説明します。</span></div></li>
+</ol>
+</div></section>
+
+<section class="s pad" id="works" style="background:var(--warm)"><div class="in">
+<div class="sh"><small>WORKS</small><h2>制作実績</h2></div>
+<div class="works">
+<a class="work" href="https://zeimu-tools.com/"><b>ぜいむツール工房（公開・運営中）</b><span>フリーランス向けのお金の計算ツールと解説記事のサイト。企画から運用まで担当。</span></a>
+<a class="work" href="https://portfolio.zeimu-tools.workers.dev/"><b>制作サンプル一覧</b><span>カフェ、工務店、印刷会社、ピラティス教室のサイト（架空のお店・会社を想定したサンプル）。</span></a>
+</div>
+</div></section>
+
+<section class="s pad"><div class="in">
+<div class="sh"><small>FAQ</small><h2>よくあるご質問</h2></div>
+<details><summary>パソコンに詳しくなくても大丈夫ですか？</summary><p>大丈夫です。必要な文章や写真の準備から、一緒に進めます。専門用語はできるだけ使わずにご説明します。</p></details>
+<details><summary>修正は何回までできますか？</summary><p>デザインの確認後と、公開前の確認時に、それぞれ2回まで修正を含んでいます。大きく内容が変わる場合は、事前にご相談します。</p></details>
+<details><summary>支払い方法は？</summary><p>銀行振込です。ご契約時に着手金として半額、公開後に残りをお支払いいただきます。小さな修正は、作業前のお支払いをお願いしています。</p></details>
+<details><summary>AIを使って作るのですか？</summary><p>作業を効率よく進めるために、AIツールも活用しています。仕上がりは必ず自分の目で確認し、スマホとパソコンで表示を確かめてからお渡しします。</p></details>
+<details><summary>公開後の更新もお願いできますか？</summary><p>はい。ご自身で更新できる作りにすることも、更新作業をご依頼いただくこともできます。</p></details>
+<details><summary>連絡はいつ取れますか？</summary><p>会社員として働きながら制作しているため、平日の夜と土日を中心に対応しています。メッセージには、原則24時間以内にお返事します。</p></details>
+</div></section>
+
+<section class="s pad contact" id="contact"><div class="in">
+<h2>まずは、お気軽にご相談ください</h2>
+<p>相談・お見積もりは無料です。「こんなことはできる？」という段階でもかまいません。下のフォームから、作りたいものやご予算をお知らせください。</p>
+<a class="btn" id="formlink" href="#contact">相談フォームを開く（準備中）</a>
+</div></section>
+</main>
+<footer class="pad">© 2026 ふじ｜Web制作</footer>
+<div class="sticky"><a class="btn" href="#contact">無料で相談する</a></div>
+</body>
+</html>

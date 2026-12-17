@@ -1,0 +1,7 @@
+// 制作受付用LP（ふじ｜Web制作）の Cloudflare Workers 設定。lp/public の中身だけを公開する。
+// Cloudflare では、このリポジトリを選び、ルートディレクトリ（Path）に lp を指定して別のアプリとして公開する。
+{
+  "name": "fuji-web",
+  "compatibility_date": "2026-06-01",
+  "assets": { "directory": "./public" }
+}
