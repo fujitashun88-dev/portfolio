@@ -119,4 +119,3 @@ header.top.sc{box-shadow:0 10px 30px -20px rgba(0,0,0,.35)}
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--d,0) * 80ms)}
 .js .rv.in{opacity:1;transform:none}
 @media(max-width:760px){.hero-ph{margin-top:12px}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}

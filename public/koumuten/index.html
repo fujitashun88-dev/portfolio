@@ -127,7 +127,6 @@ footer p{margin:0;font-size:12px}
   .head .btn::after{display:none}
   .hero{height:calc(100svh - 96px)}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.line span,.hero .lead,.hero .btn{transform:none;opacity:1}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -236,7 +235,7 @@ footer p{margin:0;font-size:12px}
 
 <script>
 (function(){
-  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reduce=false; // 端末の「視差効果を減らす」設定に関係なく演出を出す
   document.documentElement.classList.add("js");
   var head=document.querySelector(".head");
   var flow=document.querySelector(".flow"),steps=flow?[].slice.call(flow.querySelectorAll("li")):[];

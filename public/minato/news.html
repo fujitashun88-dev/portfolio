@@ -35,7 +35,7 @@
 <script src="news.js" defer></script>
 <script>
 (function(){
-  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reduce=false; // 端末の「視差効果を減らす」設定に関係なく演出を出す
   document.documentElement.classList.add("js");
   var head=document.querySelector("header.top");
   addEventListener("scroll",function(){head.classList.toggle("sc",scrollY>8)},{passive:true});

@@ -120,7 +120,6 @@ footer{text-align:center;padding:48px 20px 110px;color:var(--sub);font-size:12px
   .sticky{display:block}
   .head .btn{display:none}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.chk path{stroke-dashoffset:0}}
 </style>
 </head>
 <body>
@@ -235,7 +234,7 @@ footer{text-align:center;padding:48px 20px 110px;color:var(--sub);font-size:12px
 
 <script>
 (function(){
-  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reduce=false; // 端末の「視差効果を減らす」設定に関係なく演出を出す
   document.documentElement.classList.add("js");
   var sticky=document.querySelector(".sticky"),book=document.getElementById("book");
   addEventListener("scroll",function(){var b=book.getBoundingClientRect();sticky.classList.toggle("show",scrollY>500&&b.top>innerHeight)},{passive:true});
